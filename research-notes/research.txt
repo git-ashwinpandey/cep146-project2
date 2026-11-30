@@ -1,0 +1,11 @@
+Google released Gemini 4 Neon on November 18, 2026. It’s an AI model designed for tasks like writing code and working with information from PDFs, spreadsheets, and charts. Google says Neon is built to handle complicated tasks while keeping the time and cost down.
+
+In launch-day tests by Artificial Analysis, Neon scored 61 and Gemini 4 Carbon scored 60. Neon was tested at its highest reasoning setting, while Carbon was tested at its high setting. Neon took about 21 minutes per task compared with 36 minutes for Carbon. It also cost about 17% less per task when compared with Carbon’s standard pricing
+
+Benefits
+Delivers across enterprise, analytical, and scientific work
+Built for production-ready code
+Brings efficiency and control to production-grade workflows
+Built for fast, low cost, frontier-level cyber defense -> Finding code vulnerabilities, Validating risk through exploitation, Patching vulnerabilities
+Designed for safe, dependable execution -> Mitigating frontier misuse safety risks, Advancing alignment and disciplined model behavior, Protecting users from indirect prompt injection attacks
+Built for deeper analysis - Higher-quality writing and knowledge work, Reliable research and analysis, Faster help for tougher tasks
