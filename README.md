@@ -7,7 +7,7 @@ This is a group project about Google’s release of Gemini 4 Neon on November 18
 | Name | Student number |  
 | --- | --- |
 | Ashwin Pandey | 156027211 |
-| Name | Student Number |
+| Tobias Tam | 159276195 |
 | Name | Student Number |
 
 ## Presentation
