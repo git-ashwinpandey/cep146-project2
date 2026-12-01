@@ -13,7 +13,7 @@ This is a group project about Google’s release of Gemini 4 Neon on November 18
 ## Presentation
 
 
-## Discussion question
+## Discussion Question
 
 
 ## Sources
