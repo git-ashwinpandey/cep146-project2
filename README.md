@@ -14,4 +14,4 @@ This is a group project about Google’s release of Gemini 4 Neon on November 18
 
 
 ## Discussion Question
-
+How Do you think Ai like Gemini 4 Neon improve what we think about AI?
